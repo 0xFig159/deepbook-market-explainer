@@ -45,12 +45,12 @@ export default function Header() {
             </svg>
           </a>
           <a
-            href="https://github.com/MystenLabs"
+            href="https://github.com/0xFig159/deepbook-market-explainer"
             target="_blank"
             rel="noreferrer"
             className="hidden rounded-xl p-2 text-[var(--sea-ink-soft)] transition hover:bg-[var(--link-bg-hover)] hover:text-[var(--sea-ink)] sm:block"
           >
-            <span className="sr-only">Mysten Labs GitHub</span>
+            <span className="sr-only">GitHub</span>
             <svg viewBox="0 0 16 16" aria-hidden="true" width="22" height="22">
               <path
                 fill="currentColor"
